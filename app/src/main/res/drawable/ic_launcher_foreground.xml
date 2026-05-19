@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Shield shape with cross — Luma emergency icon -->
+    <!-- Centered in the 66dp safe zone (inset 21dp on each side) -->
+    <group
+        android:translateX="21"
+        android:translateY="21">
+        <!-- Shield outline -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M33,5.1L6,16.5v16.5C6,49.65 17.16,65.34 33,69 48.84,65.34 60,49.65 60,33V16.5L33,5.1zM33,63.84C19.68,60.36 11.4,47.46 11.4,33.54V20.1L33,10.56 54.6,20.1v13.44C54.6,47.46 46.32,60.36 33,63.84z" />
+        <!-- Cross / plus in the center of the shield -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M29.4,24h7.2v8.4H45v7.2H36.6V48H29.4V39.6H21V32.4h8.4z" />
+    </group>
+</vector>
